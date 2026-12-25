@@ -41,6 +41,19 @@ External themes and artwork have separate rights; see the setup's attribution no
 
 ---
 
+## Kanagawa Dragon desktop — Arch Linux + Hyprland (December 2026)
+
+**[Wayland configuration and guide](WM/hyprland/arch-kanagawa-dragon/README.md)** ·
+[English installation](WM/hyprland/arch-kanagawa-dragon/INSTALL.en.md) ·
+[Deutsche Anleitung](WM/hyprland/arch-kanagawa-dragon/INSTALL.de.md).
+
+Cthulhu's existing Arch workstation moved from dwm/X11 to Hyprland 0.57.2 (Lua).
+Dual-monitor gaming, Kanagawa Dragon, Dwindle tiling, Kitty, Rofi, GTK, TTY login
+and a clipboard without history. This standalone configuration library does not
+replace the original XMonad setup or change the backup/restore framework.
+
+---
+
 ## Philosophy
 
 - **Safe operations first**: restore paths are never overwritten silently; user confirmation is required.
